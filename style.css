@@ -1,1 +1,45 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.colour {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: end;
+}
 
+.colour:nth-child(1) {
+  background-color: #031d44;
+}
+
+.colour:nth-child(2) {
+  background-color: #04395e;
+}
+.colour:nth-child(3) {
+  background-color: #70a288;
+}
+.colour:nth-child(4) {
+  background-color: #dab785;
+}
+.colour:nth-child(5) {
+  background-color: #d5896f;
+}
+
+.palette {
+  display: flex;
+  height: 70vh;
+}
+
+.generate-btn {
+  border-radius: 5px;
+  padding: 10px 24px;
+  cursor: pointer;
+  transition: 0.2s;
+  display: block;
+  margin: 24px auto 0;
+}
+.generate-btn:hover {
+  background-color: #04395e;
+  color: white;
+}
