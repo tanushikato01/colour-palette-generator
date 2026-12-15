@@ -1,4 +1,8 @@
 const hexChars = "0123456789ABCDEF";
+const colourBoxes = document.querySelectorAll(".colour");
+const generateBtn = document.querySelector(".generate-btn");
+console.log(colourBoxes);
+console.log(generateBtn);
 
 function getRandomColour() {
   let colour = "#";
@@ -7,7 +11,3 @@ function getRandomColour() {
   }
   return colour;
 }
-
-console.log(getRandomColour());
-console.log(getRandomColour());
-console.log(getRandomColour());
