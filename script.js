@@ -1,7 +1,13 @@
 const hexChars = "0123456789ABCDEF";
-let colour = "#";
 
-for (let i = 0; i < 6; i++) {
-  colour += hexChars[Math.floor(Math.random() * 16)];
+function getRandomColour() {
+  let colour = "#";
+  for (let i = 0; i < 6; i++) {
+    colour += hexChars[Math.floor(Math.random() * 16)];
+  }
+  return colour;
 }
-console.log(colour);
+
+console.log(getRandomColour());
+console.log(getRandomColour());
+console.log(getRandomColour());
