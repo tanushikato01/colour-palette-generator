@@ -20,3 +20,10 @@ function generatePalette() {
 generatePalette(); // FUNCTION forEach to generate random colour for each box and hex/text that matches the colour
 
 generateBtn.addEventListener("click", generatePalette);
+
+document.addEventListener("keydown", function (event) {
+  if (event.code === "Space") {
+    event.preventDefault();
+    generatePalette();
+  }
+});
