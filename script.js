@@ -15,6 +15,7 @@ function generatePalette() {
     const newColour = getRandomColour();
     box.style.backgroundColor = newColour;
     box.querySelector("p").textContent = newColour;
+    box.querySelector("p").style.color = getTextColour(newColour);
   });
 }
 generatePalette(); // FUNCTION forEach to generate random colour for each box and hex/text that matches the colour
@@ -27,3 +28,14 @@ document.addEventListener("keydown", function (event) {
     generatePalette();
   }
 });
+function getTextColour(hex) {
+  const r = parseInt(hex.slice(1, 3), 16);
+  const g = parseInt(hex.slice(3, 5), 16);
+  const b = parseInt(hex.slice(5, 7), 16);
+  const brightness = (r * 299 + g * 587 + b * 114) / 1000;
+  if (brightness < 128) {
+    return "white";
+  } else {
+    return "black";
+  }
+}
