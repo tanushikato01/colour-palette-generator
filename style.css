@@ -64,6 +64,7 @@ h1 {
 }
 .generate-btn:active {
   transform: translateY(0);
+  background-color: #f88c83;
 }
 @media (max-width: 600px) {
   .palette {
@@ -74,5 +75,14 @@ h1 {
   }
   .colour {
     justify-content: center;
+  }
+}
+
+@media (hover: hover) {
+  .generate-btn:hover {
+    background-color: #f88c83;
+    color: #2b2c2f;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
   }
 }
