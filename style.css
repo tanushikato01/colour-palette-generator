@@ -71,6 +71,9 @@ h1 {
   .colour {
     justify-content: center;
   }
+  .tagline span {
+    display: block;
+  }
 }
 
 @media (hover: hover) {
