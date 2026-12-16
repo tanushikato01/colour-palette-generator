@@ -74,8 +74,6 @@ h1 {
   padding: 10px var(--space-l);
   cursor: pointer;
   transition: 0.2s;
-  display: block;
-  margin: var(--space-l) auto 0;
   border: none;
   background-color: var(--colour-charcoal);
   color: white;
@@ -130,6 +128,12 @@ h1 {
 }
 .colour.locked .icon-unlocked {
   display: none;
+}
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-s);
+  margin: var(--space-l) auto 0;
 }
 
 @media (max-width: 600px) {
