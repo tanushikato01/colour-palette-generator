@@ -42,7 +42,13 @@ function getTextColour(hex) {
 const copyBtns = document.querySelectorAll(".copy-btn");
 copyBtns.forEach(function (btn) {
   btn.addEventListener("click", function () {
-    const hex = btn.closest(".colour").querySelector("p").textContent;
+    const p = btn.closest(".colour").querySelector("p");
+    if (p.textContent === "Copied!") return;
+    const hex = p.textContent;
     navigator.clipboard.writeText(hex);
+    p.textContent = "Copied!";
+    setTimeout(function () {
+      p.textContent = hex;
+    }, 1000);
   });
 });
