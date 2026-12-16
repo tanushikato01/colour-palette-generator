@@ -26,6 +26,8 @@
 
   /* Icons */
   --icon-size: 20px;
+
+  /* Buttons */
 }
 body {
   margin: 0;
@@ -68,19 +70,24 @@ h1 {
   border-radius: var(--radius-card);
   overflow: hidden;
 }
-
-.generate-btn {
+.btn {
   border-radius: var(--radius-pill);
+  border: 2px solid var(--colour-charcoal);
   padding: 10px var(--space-l);
   cursor: pointer;
   transition: 0.2s;
-  border: none;
-  background-color: var(--colour-charcoal);
-  color: white;
   font-size: var(--font-size-button);
   font-family: inherit;
   font-weight: inherit;
   letter-spacing: inherit;
+}
+.generate-btn {
+  background-color: var(--colour-charcoal);
+  color: white;
+}
+.export-btn {
+  background: none;
+  color: var(--colour-charcoal);
 }
 
 .generate-btn:active {
