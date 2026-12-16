@@ -15,8 +15,12 @@ function generatePalette() {
     if (box.classList.contains("locked")) return;
     const newColour = getRandomColour();
     box.style.backgroundColor = newColour;
-    box.style.color = getTextColour(newColour);
+    const textColour = getTextColour(newColour);
+    box.style.color = textColour;
     box.querySelector("p").textContent = newColour;
+    const ratio = getContrast(newColour, textColour);
+    box.querySelector(".contrast").textContent =
+      getRating(ratio) + " " + ratio.toFixed(1);
   });
 }
 generatePalette(); // FUNCTION forEach to generate random colour for each box and hex/text that matches the colour
@@ -84,4 +88,13 @@ function getContrast(bgHex, textColour) {
   const lighter = Math.max(bg, text);
   const darker = Math.min(bg, text);
   return (lighter + 0.05) / (darker + 0.05);
+}
+function getRating(ratio) {
+  if (ratio >= 7) {
+    return "AAA";
+  } else if (ratio >= 4.5) {
+    return "AA";
+  } else {
+    return "Fail";
+  }
 }
