@@ -14,8 +14,8 @@ function generatePalette() {
   colourBoxes.forEach(function (box) {
     const newColour = getRandomColour();
     box.style.backgroundColor = newColour;
+    box.style.color = getTextColour(newColour);
     box.querySelector("p").textContent = newColour;
-    box.querySelector("p").style.color = getTextColour(newColour);
   });
 }
 generatePalette(); // FUNCTION forEach to generate random colour for each box and hex/text that matches the colour
@@ -39,3 +39,10 @@ function getTextColour(hex) {
     return "black";
   }
 }
+const copyBtns = document.querySelectorAll(".copy-btn");
+copyBtns.forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    const hex = btn.closest(".colour").querySelector("p").textContent;
+    navigator.clipboard.writeText(hex);
+  });
+});
