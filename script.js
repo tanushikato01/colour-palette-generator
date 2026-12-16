@@ -12,6 +12,7 @@ function getRandomColour() {
 
 function generatePalette() {
   colourBoxes.forEach(function (box) {
+    if (box.classList.contains("locked")) return;
     const newColour = getRandomColour();
     box.style.backgroundColor = newColour;
     box.style.color = getTextColour(newColour);
@@ -50,5 +51,12 @@ copyBtns.forEach(function (btn) {
     setTimeout(function () {
       p.textContent = hex;
     }, 1000);
+  });
+});
+
+const lockBtns = document.querySelectorAll(".lock-btn");
+lockBtns.forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    btn.closest(".colour").classList.toggle("locked");
   });
 });

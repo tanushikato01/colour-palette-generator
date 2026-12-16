@@ -84,6 +84,26 @@ h1 {
   width: 20px;
   height: 20px;
 }
+.lock-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  color: inherit;
+  cursor: pointer;
+}
+.lock-btn svg {
+  width: 20px;
+  height: 20px;
+}
+.icon-locked {
+  display: none;
+}
+.colour.locked .icon-locked {
+  display: inline;
+}
+.colour.locked .icon-unlocked {
+  display: none;
+}
 
 @media (max-width: 600px) {
   .palette {
