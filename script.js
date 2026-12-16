@@ -96,3 +96,21 @@ function getRating(ratio) {
     return "Fail";
   }
 }
+function getPaletteCSS() {
+  let css = ":root {\n";
+  colourBoxes.forEach(function (box, index) {
+    const hex = box.querySelector("p").textContent;
+    css += "  --colour-" + (index + 1) + ": " + hex + ";\n";
+  });
+  css += "}";
+  return css;
+}
+
+const exportBtn = document.querySelector(".export-btn");
+exportBtn.addEventListener("click", function () {
+  navigator.clipboard.writeText(getPaletteCSS());
+  exportBtn.textContent = "Copied!";
+  setTimeout(function () {
+    exportBtn.textContent = "Copy as CSS";
+  }, 1000);
+});
