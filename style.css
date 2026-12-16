@@ -6,6 +6,26 @@
   --colour-mint: #a2cdc5;
   --colour-purple: #9e79aa;
   --colour-teal: #7ab6be;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-s: 8px;
+  --space-m: 20px;
+  --space-l: 24px;
+  --space-xl: 28px;
+
+  /* Font sizes */
+  --font-size-button: 1rem;
+  --font-size-hex: 1.1rem;
+  --font-size-tagline: 2.5rem;
+  --font-size-tagline-mobile: 1.75rem;
+
+  /* Radius */
+  --radius-card: 24px;
+  --radius-pill: 999px;
+
+  /* Icons */
+  --icon-size: 20px;
 }
 body {
   margin: 0;
@@ -16,16 +36,16 @@ body {
 }
 header img {
   height: 48px;
-  padding: 28px;
+  padding: var(--space-xl);
 }
 h1 {
   margin: 0;
 }
 .tagline {
   margin: 0;
-  padding: 0 28px 28px;
+  padding: 0 var(--space-xl) var(--space-xl);
   font: inherit;
-  font-size: 2.5rem;
+  font-size: var(--font-size-tagline);
   font-weight: 800;
 }
 
@@ -34,32 +54,32 @@ h1 {
   flex: 1;
   flex-direction: column;
   justify-content: end;
-  padding: 20px;
+  padding: var(--space-m);
 }
 
 .colour p {
-  font-size: 1.1rem;
+  font-size: var(--font-size-hex);
   margin: 0;
 }
 .palette {
   display: flex;
   height: 60vh;
-  margin: 0px 28px;
-  border-radius: 24px;
+  margin: 0px var(--space-xl);
+  border-radius: var(--radius-card);
   overflow: hidden;
 }
 
 .generate-btn {
-  border-radius: 999px;
-  padding: 10px 24px;
+  border-radius: var(--radius-pill);
+  padding: 10px var(--space-l);
   cursor: pointer;
   transition: 0.2s;
   display: block;
-  margin: 24px auto 0;
+  margin: var(--space-l) auto 0;
   border: none;
   background-color: var(--colour-charcoal);
   color: white;
-  font-size: 16px;
+  font-size: var(--font-size-button);
   font-family: inherit;
   font-weight: inherit;
   letter-spacing: inherit;
@@ -78,18 +98,18 @@ h1 {
 .actions {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: var(--space-s);
 }
 .copy-btn {
   background: none;
   border: none;
-  padding: 4px;
+  padding: var(--space-xs);
   color: inherit;
   cursor: pointer;
 }
 .copy-btn svg {
-  width: 20px;
-  height: 20px;
+  width: var(--icon-size);
+  height: var(--icon-size);
 }
 .lock-btn {
   background: none;
@@ -99,8 +119,8 @@ h1 {
   cursor: pointer;
 }
 .lock-btn svg {
-  width: 20px;
-  height: 20px;
+  width: var(--icon-size);
+  height: var(--icon-size);
 }
 .icon-locked {
   display: none;
@@ -117,7 +137,7 @@ h1 {
     flex-direction: column;
   }
   .tagline {
-    font-size: 1.75rem;
+    font-size: var(--font-size-tagline-mobile);
   }
   .colour {
     justify-content: center;
