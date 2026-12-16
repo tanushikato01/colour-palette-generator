@@ -60,3 +60,28 @@ lockBtns.forEach(function (btn) {
     btn.closest(".colour").classList.toggle("locked");
   });
 });
+function toLinear(c) {
+  if (c <= 0.03928) {
+    return c / 12.92;
+  } else {
+    return Math.pow((c + 0.055) / 1.055, 2.4);
+  }
+}
+function getLuminance(hex) {
+  const r = parseInt(hex.slice(1, 3), 16) / 255;
+  const g = parseInt(hex.slice(3, 5), 16) / 255;
+  const b = parseInt(hex.slice(5, 7), 16) / 255;
+  return 0.2126 * toLinear(r) + 0.7152 * toLinear(g) + 0.0722 * toLinear(b);
+}
+function getContrast(bgHex, textColour) {
+  const bg = getLuminance(bgHex);
+  let text;
+  if (textColour === "white") {
+    text = 1;
+  } else {
+    text = 0;
+  }
+  const lighter = Math.max(bg, text);
+  const darker = Math.min(bg, text);
+  return (lighter + 0.05) / (darker + 0.05);
+}
