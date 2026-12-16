@@ -1,11 +1,18 @@
 @import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap");
-
+:root {
+  --colour-charcoal: #2b2c2f;
+  --colour-coral: #f88c83;
+  --colour-yellow: #f8be63;
+  --colour-mint: #a2cdc5;
+  --colour-purple: #9e79aa;
+  --colour-teal: #7ab6be;
+}
 body {
   margin: 0;
   font-family: "Nunito", sans-serif;
   font-weight: bold;
   letter-spacing: 1px;
-  color: #2b2c2f;
+  color: var(--colour-charcoal);
 }
 header img {
   height: 48px;
@@ -50,7 +57,7 @@ h1 {
   display: block;
   margin: 24px auto 0;
   border: none;
-  background-color: #2b2c2f;
+  background-color: var(--colour-charcoal);
   color: white;
   font-size: 16px;
   font-family: inherit;
@@ -60,7 +67,7 @@ h1 {
 
 .generate-btn:active {
   transform: translateY(0);
-  background-color: #f88c83;
+  background-color: var(--colour-coral);
 }
 
 .colour-info {
@@ -122,7 +129,7 @@ h1 {
 
 @media (hover: hover) {
   .generate-btn:hover {
-    background-color: #f88c83;
+    background-color: var(--colour-coral);
     color: #2b2c2f;
     transform: translateY(-2px);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
