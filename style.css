@@ -130,7 +130,7 @@ h1 {
 @media (hover: hover) {
   .generate-btn:hover {
     background-color: var(--colour-coral);
-    color: #2b2c2f;
+    color: var(--colour-charcoal);
     transform: translateY(-2px);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
   }
