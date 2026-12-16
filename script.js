@@ -34,11 +34,9 @@ document.addEventListener("keydown", function (event) {
   }
 });
 function getTextColour(hex) {
-  const r = parseInt(hex.slice(1, 3), 16);
-  const g = parseInt(hex.slice(3, 5), 16);
-  const b = parseInt(hex.slice(5, 7), 16);
-  const brightness = (r * 299 + g * 587 + b * 114) / 1000;
-  if (brightness < 128) {
+  const whiteContrast = getContrast(hex, "white");
+  const blackContrast = getContrast(hex, "black");
+  if (whiteContrast > blackContrast) {
     return "white";
   } else {
     return "black";
