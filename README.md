@@ -1,4 +1,4 @@
-![Paletta logo](images/paletta-logo.svg)
+![Paletta logo](images/paletta-logo.png)
 
 # Paletta
 
